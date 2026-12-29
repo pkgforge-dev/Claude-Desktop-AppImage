@@ -33,7 +33,7 @@ case "$ARCH" in
 		;;
 esac
 
-pacman -Syu --noconfirm patchelf libnss_nis nss-mdns nss socat qemu-img $qemu_pkg
+pacman -Syu --noconfirm patchelf nss socat qemu-img $qemu_pkg
 pacman $edk2_flag --noconfirm $edk2_pkg
 
 echo "Installing debloated packages..."
